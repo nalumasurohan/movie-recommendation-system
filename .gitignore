@@ -4,7 +4,7 @@
 *.h5
 
 # Data files
-*.csv
+
 data/
 
 # Jupyter
