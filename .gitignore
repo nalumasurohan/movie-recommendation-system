@@ -1,0 +1,14 @@
+# Large / generated files
+*.pkl
+*.joblib
+*.h5
+
+# Data files
+*.csv
+data/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
